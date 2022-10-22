@@ -70,8 +70,29 @@ The system volume is the partition on a drive needed just for an OS. The boot vo
 
 
 System Configuration Utility
-The System Configuration msconfig command) is used to troubleshoot Windows startup problems by disabling startup programs and services one at a time or several at once. This graphical utility reduces the chances of making typing errors, deleting files, and other misfortunes that occur when technicians work from a command prompt
+The System Configuration config command is used to troubleshoot Windows startup problems by disabling startup programs and services one at a time or several at once. This graphical utility reduces the chances of making typing errors, deleting files, and other misfortunes that occur when technicians work from a command prompt
 
 Task Manager
 
 [Task Manager](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/gloss01.html#gloss01_1248) is a Windows-based utility that displays applications currently loaded into memory, processes that are currently running, processor usage, and memory details. To activate Task Manager, right-click or tap and briefly hold an empty spot on the taskbar and select Task Manager. Task Manager is commonly used to kill (stop) programs that have quit responding. Task Manager is also a great way to get a graphical overview of how the system performs or which programs use a lot of memory.
+
+# Week 7
+
+## Text Book Reading Notes
+### Basic Operating Systems Overview
+
+Operating systems (OS) ties together software to hardware and system to user. An operating system can just be a command line.  More often than not it is a combo of a functional Graphic User Interface and a command line.  To have deeper access to the functions of an OS, technicians often use what ever a command prompt application or terminal to use commands.  
+
+![15fig02](https://user-images.githubusercontent.com/112409237/197356539-84903683-1ca2-4a95-911b-e99d92348746.jpg)
+
+### Managing Windows Files and Folders
+
+Below are some extension types.
+
+![extensions](https://user-images.githubusercontent.com/112409237/197357405-3ef38f10-39cf-41d8-bb78-0f19ee461513.png)
+
+Indexing is a process that Windows uses to quickly search and access easily. 
+
+## Article Notes
+
+PowerShell is a great tool for interacting with a Windows OS on a deeper level.  Where commonly recognized commands stop PowerShell continues.  Generating complicated functional scripts goes to Powershell.
