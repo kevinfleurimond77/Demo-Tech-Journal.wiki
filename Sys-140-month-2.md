@@ -95,4 +95,4 @@ Indexing is a process that Windows uses to quickly search and access easily.
 
 ## Article Notes
 
-PowerShell is a great tool for interacting with a Windows OS on a deeper level.  Where commonly recognized commands stop PowerShell continues.  Generating complicated functional scripts goes to Powershell.
+PowerShell is a great tool for interacting with a Windows OS on a deeper level.  Where commonly recognized commands stop PowerShell continues.  Generating complicated functional scripts goes to PowerShell.  You can interact with all forms of data in PowerShell. 
