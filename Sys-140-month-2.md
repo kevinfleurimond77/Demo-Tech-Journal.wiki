@@ -96,3 +96,13 @@ Indexing is a process that Windows uses to quickly search and access easily.
 ## Article Notes
 
 PowerShell is a great tool for interacting with a Windows OS on a deeper level.  Where commonly recognized commands stop PowerShell continues.  Generating complicated functional scripts goes to PowerShell.  You can interact with all forms of data in PowerShell. 
+
+# Week 8
+
+## Website Notes
+
+Serial transmission, is a data communication system where bits flow between each system bi-directional. A bit flows per clock pulse.
+
+Parallel Transmission, is a data communication system where data flows simultaneously allowing for more to be transmitted between systems. 
+
+When an external device interacts with a system the data from the interaction is stored on the system's memory unit. 
