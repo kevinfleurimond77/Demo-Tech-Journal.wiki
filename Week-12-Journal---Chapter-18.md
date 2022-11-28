@@ -47,8 +47,8 @@ This only really happens when someone is socially engineered to give away access
 ## Teacher Questions
 Why would a door lock be problematic to maintain for Skiff 100? Which three physical security controls would you recommend be implemented to protect Skiff 100 if the card access that you currently have was not an option?  Explain your response.
 
-
+A regular door lock with basic key functionality would be expensive and extremely insecure. If a key were to get into the wrong hands the school would have to change the entire ecosystem.   I would set up a key fob and man trap combo.  You don't have to   
 
 Which form of multifactor authentication could be implemented on Skiff 100 computers to prevent someone from being able to login if they stole credentials?  (Refer back to Table 18.1) Why did you choose those options?
 
-
+A Smart card and smart token would work wonders.  If the smart card is stolen it can be deactivated and a smart token is another seperatre item like the card. 
