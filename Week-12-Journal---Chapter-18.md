@@ -1,7 +1,4 @@
 # Chapter 18 reading notes
-# Week 12
-
-## Reading Notes
 
 ### Security Policy
 
