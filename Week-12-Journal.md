@@ -49,3 +49,6 @@ A regular door lock with basic key functionality would be expensive and extremel
 Which form of multifactor authentication could be implemented on Skiff 100 computers to prevent someone from being able to login if they stole credentials?  (Refer back to Table 18.1) Why did you choose those options?
 
 A Smart card and smart token would work wonders.  If the smart card is stolen it can be deactivated and a smart token is another seperatre item like the card. 
+
+
+
