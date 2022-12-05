@@ -43,3 +43,4 @@ An alternative method is to locate the folder using Windows Explorer (Vista/7)/F
 Wireless Network Security Overview (stop at 'MAC Address Filtering')
 
 The original 802.11 standards define two mechanisms for wireless security: authentication and data confidentiality. The two types of authentication are open and shared key. [Open authentication](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/gloss01.html#gloss01_843) allows a wireless network device to send a frame to the access point with the sender’s identity (MAC address). Open authentication is used when no authentication is required. [Shared key authentication](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/gloss01.html#gloss01_1120) requires the use of a shared key, which is a group of characters that the wireless network device and access point must have in common.
+
