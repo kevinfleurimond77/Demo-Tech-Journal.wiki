@@ -64,5 +64,10 @@ Security measures: Organizations must apply security measures in order to effect
 ## Teacher Questions
 Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?
 
+If someone is looking at a computer for data forensic reasons, it is a bad idea. If you are unable to do anything with the computer, you might have to restart and try booting into an antivirus flash drive to clean up your computer. 
+
 What is the native antivirus tool for Windows?  How does it compare to other antivirus products?
+The Windows 10 and 11 Antivirus is called Microsoft Defender Antivirus.  As a very self-aware computer user, the provided software is actually somewhat versatile.  Still not comparable to Macintosh devices with how open windows can be, with sometimes allowing kernel level access without properly alerting the user.  Considering it can also work in tandem with other Antivirus software is helpful. 
+
 What are three security features you could implement for Wifi security? Explain each one in your own words.
+A Key token + Locking connectivity through providing internal hashed passwords to go with said Token + UTM.
